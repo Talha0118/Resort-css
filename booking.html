@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Room Booking</title>
+<style>
+  body{
+    background-image:linear-gradient(rgba(255,255,255,0.5)), url("12.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 200vh;
+    margin: 0;  
+  }
+  header{
+    background-color: rgb(140, 148, 212);
+  } 
+  input[type="submit"]
+  {
+     background: rgb(45, 201, 68);
+    color: white;
+  } 
+  input[type="reset"]
+  {
+    background: rgb(201, 42, 42);
+    color: white;
+  }
+</style>
+</head>
+
+<body>
+
+<center>
+
+<h1 style="color: red;">Room Booking</h1>
+<header>
+<hr>
+
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="booking.html">Booking</a> |
+<a href="display.html">Display</a>
+
+<hr>
+</header>
+
+
+<form>
+
+<table cellpadding="10">
+
+<tr>
+<td>Name</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>Mobile Number</td>
+<td><input type="tel" required></td>
+</tr>
+
+<tr>
+<td>Check In</td>
+<td><input type="date"></td>
+</tr>
+
+<tr>
+<td>Check Out</td>
+<td><input type="date"></td>
+</tr>
+
+<tr>
+<td>Number of Persons</td>
+<td>
+<input type="number" min="1" max="10">
+</td>
+</tr>
+
+<tr>
+<td>Room Type</td>
+
+<td>
+
+<select>
+
+<option>Deluxe</option>
+
+<option>Super Deluxe</option>
+
+<option>Luxury</option>
+
+<option>Suite</option>
+
+</select>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td></td>
+
+<td>
+
+<input type="submit" value="Book Now">
+
+<input type="reset">
+
+</td>
+
+</tr>
+
+</table>
+
+</form>
+
+</center>
+
+</body>
+</html>
